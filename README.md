@@ -1,51 +1,47 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:00B4D8,100:FF6AD5&height=230&animation=fadeIn&section=header&text=Lakshmana%20Prabha%20A%20R&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20%26%20ML%20Student%20%7C%20Hardware%20%2B%20Software%20Builder&descSize=17&descAlignY=58" width="100%" alt="Lakshmana Prabha A R, AI and ML student" />
+<img src="banner.svg" width="100%" alt="Lakshmana Prabha A R: Frontend, AI and ML, Hardware" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=520&lines=%F0%9F%A4%96+Teaching+machines+to+see;%F0%9F%94%8C+Where+code+meets+circuits;%F0%9F%9A%80+Idea+%E2%86%92+Prototype+%E2%86%92+Impact" alt="AI and ML student, hardware and software builder" />
+<br/>
 
-### Hi there 👋 I build tech that can sense, think and help
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FF2D95&center=true&vCenter=true&width=520&lines=%F0%9F%8E%A8+Crafting+frontend+experiences;%F0%9F%A4%96+Building+with+AI+and+ML;%F0%9F%94%8C+Bringing+ideas+to+hardware" alt="Web interfaces, AI and hardware" />
 
-**Artificial Intelligence & Machine Learning** enthusiast,<br/>
-building AI-integrated solutions for hackathons and real-world problems.
+### Hi there 👋 I love building things
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6C63FF?style=for-the-badge)](https://www.linkedin.com/in/lakshmana-prabha-a-r-039b53381)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-6C63FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakshmanaprabha.ar2025aiml@sece.ac.in)
+I create **web interfaces**, build **AI/ML models** and prototype with **hardware**.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-FF2D95?style=for-the-badge)](https://www.linkedin.com/in/lakshmana-prabha-a-r-039b53381)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-FF6A00?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lakshmanaprabha.ar2025aiml@sece.ac.in)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00B4D8,100:FF6AD5&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD200,50:FF6A00,100:FF2D95&height=3" width="100%" alt="" />
 
-## 🧠 Boot Sequence
+## ✨ What I Enjoy
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="260"><h1>🎨</h1><b>Frontend</b><br/>Making responsive pages with HTML, CSS, JavaScript and React</td>
+<td align="center" width="260"><h1>🤖</h1><b>AI &amp; ML</b><br/>Building and comparing models on real data</td>
+<td align="center" width="260"><h1>🔌</h1><b>Hardware</b><br/>Building assistive tech ideas with ESP32</td>
+</tr>
+</table>
+</div>
 
 ```python
-class LakshmanaPrabha:
-    role      = "AI & ML Builder"
-    loves     = ["Artificial Intelligence", "Hardware", "Software"]
-    building  = "AI-integrated prototypes for hackathons"
-    sharpening = ["Machine Learning", "Data Structures"]
-    goal      = "AI/ML Engineer"
-
-    def motto(self):
-        return "Turn ideas into working prototypes"
+me = {
+    "focus":      ["Frontend", "AI/ML", "Data Structures"],
+    "like":       "building projects for hackathons",
+    "goal":       "become an AI/ML engineer",
+}
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,50:00B4D8,100:FF6AD5&height=3" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFD200,50:FF6A00,100:FF2D95&height=3" width="100%" alt="" />
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-### 💻 Languages
-
-<table>
-<tr>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" /><br/><sub><b>C</b></sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" /><br/><sub><b>C++</b></sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /><br/><sub><b>Python</b></sub></td>
-<td align="center" width="90"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" /><br/><sub><b>Java</b></sub></td>
-</tr>
-</table>
 
 ### 🎨 Frontend
 
@@ -55,6 +51,17 @@ class LakshmanaPrabha:
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" /><br/><sub><b>CSS</b></sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /><br/><sub><b>JavaScript</b></sub></td>
 <td align="center" width="90"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /><br/><sub><b>React</b></sub></td>
+</tr>
+</table>
+
+### 💻 Languages
+
+<table>
+<tr>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=c" width="48" height="48" alt="C" /><br/><sub><b>C</b></sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" /><br/><sub><b>C++</b></sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" /><br/><sub><b>Python</b></sub></td>
+<td align="center" width="90"><img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" /><br/><sub><b>Java</b></sub></td>
 </tr>
 </table>
 
@@ -98,5 +105,3 @@ class LakshmanaPrabha:
 </table>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:00B4D8,100:FF6AD5&height=110&section=footer" width="100%" alt="" />
